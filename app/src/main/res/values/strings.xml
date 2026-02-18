@@ -1,0 +1,60 @@
+<resources>
+    <string name="app_name">Fragment</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="rose_description">Description: Rose is known as the “queen of flowers.” It comes in many colors like red, white, pink, and yellow.\n\n
+Symbolism: It symbolizes love, beauty, and passion.\n\n
+Uses: Roses are used in perfumes, decorations, and as gifts for special occasions.</string>
+
+    <string name="sunflower_description">
+
+        Description: Sunflowers are tall plants with large yellow petals and a brown center. They always turn their heads toward the sun.\n\n
+Symbolism: They represent happiness, loyalty, and positivity.\n\n
+Uses: Sunflower seeds are used for oil and food, and the flower is often used for decoration.\n\n
+
+    </string>
+
+    <string name="lily_description">
+        Description: Lilies are beautiful, large, trumpet-shaped flowers that come in white, orange, pink, and yellow.\n \n
+Symbolism: Lilies symbolize purity, beauty, and renewal.\n\n
+Uses: Often used in religious ceremonies, weddings, and perfumes.
+
+    </string>
+
+    <string name="jasmine_description">
+
+        Description: Jasmine is a small white flower with a sweet and strong fragrance.\n\n
+Symbolism: It stands for love, purity, and elegance.\n\n
+Uses: Commonly used in perfumes, hair oils, and traditional ceremonies.
+    </string>
+
+
+    <string name="tulip_description">
+
+        Description: Tulips are cup-shaped flowers that come in many bright colors like red, purple, yellow, and pink.\n
+Symbolism: Tulips represent perfect love and new beginnings.\n\n
+Uses: Used in gardens, flower arrangements, and gifts during spring.
+
+    </string>
+
+    <string name="merigold_description">
+
+        Description: Marigolds are bright orange or yellow flowers with a strong smell.\n\n
+Symbolism: They represent warmth, creativity, and positive energy.\n\n
+Uses: Commonly used in festivals, decorations, and garlands in South Asia.
+    </string>
+
+    <string name="lotus_description">
+        Description: Lotus is a beautiful water flower that grows in ponds. It has large pink or white petals.\n\n
+Symbolism: It symbolizes purity, peace, and spiritual growth.\n\n
+Uses: Lotus is the national flower of India and Bangladesh and is used in religious and cultural ceremonies.
+    </string>
+
+    <string name="daisy_description">
+        Description: Daisies are small, white-petaled flowers with a yellow center.\n\n
+Symbolism: They represent innocence, simplicity, and joy.\n\n
+Uses: Often used in flower arrangements, gardens, and as a symbol of friendship.
+    </string>
+
+
+</resources>
